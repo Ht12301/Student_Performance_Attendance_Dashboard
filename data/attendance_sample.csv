@@ -1,0 +1,81 @@
+STUDENT_ID,SUBJECT_ID,CLASSES_HELD,CLASSES_ATTENDED
+S1001,Python,40,24
+S1001,DBMS,42,28
+S1001,Mathematics,44,31
+S1001,Data Analytics,46,35
+S1002,Python,40,26
+S1002,DBMS,42,29
+S1002,Mathematics,44,33
+S1002,Data Analytics,46,36
+S1003,Python,40,27
+S1003,DBMS,42,30
+S1003,Mathematics,44,34
+S1003,Data Analytics,46,38
+S1004,Python,40,28
+S1004,DBMS,42,31
+S1004,Mathematics,44,35
+S1004,Data Analytics,46,39
+S1005,Python,40,29
+S1005,DBMS,42,33
+S1005,Mathematics,44,36
+S1005,Data Analytics,46,40
+S1006,Python,40,30
+S1006,DBMS,42,34
+S1006,Mathematics,44,38
+S1006,Data Analytics,46,42
+S1007,Python,40,32
+S1007,DBMS,42,35
+S1007,Mathematics,44,39
+S1007,Data Analytics,46,43
+S1008,Python,40,33
+S1008,DBMS,42,36
+S1008,Mathematics,44,40
+S1008,Data Analytics,46,45
+S1009,Python,40,34
+S1009,DBMS,42,38
+S1009,Mathematics,44,42
+S1009,Data Analytics,46,29
+S1010,Python,40,35
+S1010,DBMS,42,39
+S1010,Mathematics,44,27
+S1010,Data Analytics,46,30
+S1011,Python,40,36
+S1011,DBMS,42,40
+S1011,Mathematics,44,28
+S1011,Data Analytics,46,32
+S1012,Python,40,38
+S1012,DBMS,42,26
+S1012,Mathematics,44,29
+S1012,Data Analytics,46,33
+S1013,Python,40,39
+S1013,DBMS,42,27
+S1013,Mathematics,44,31
+S1013,Data Analytics,46,34
+S1014,Python,40,25
+S1014,DBMS,42,28
+S1014,Mathematics,44,32
+S1014,Data Analytics,46,36
+S1015,Python,40,26
+S1015,DBMS,42,30
+S1015,Mathematics,44,33
+S1015,Data Analytics,46,37
+S1016,Python,40,28
+S1016,DBMS,42,31
+S1016,Mathematics,44,35
+S1016,Data Analytics,46,39
+S1017,Python,40,29
+S1017,DBMS,42,32
+S1017,Mathematics,44,36
+S1017,Data Analytics,46,40
+S1018,Python,40,30
+S1018,DBMS,42,34
+S1018,Mathematics,44,37
+S1018,Data Analytics,46,41
+S1019,Python,40,31
+S1019,DBMS,42,35
+S1019,Mathematics,44,39
+S1019,Data Analytics,46,43
+S1020,Python,40,32
+S1020,DBMS,42,36
+S1020,Mathematics,44,40
+S1020,Data Analytics,46,44
