@@ -1,0 +1,81 @@
+student_id,subject,marks,max_marks
+S001,Mathematics,48,100
+S001,Python,59,100
+S001,Data Analytics,70,100
+S001,Digital Electronics,81,100
+S002,Mathematics,55,100
+S002,Python,66,100
+S002,Data Analytics,77,100
+S002,Digital Electronics,88,100
+S003,Mathematics,62,100
+S003,Python,73,100
+S003,Data Analytics,84,100
+S003,Digital Electronics,95,100
+S004,Mathematics,69,100
+S004,Python,80,100
+S004,Data Analytics,91,100
+S004,Digital Electronics,51,100
+S005,Mathematics,76,100
+S005,Python,87,100
+S005,Data Analytics,98,100
+S005,Digital Electronics,58,100
+S006,Mathematics,83,100
+S006,Python,94,100
+S006,Data Analytics,54,100
+S006,Digital Electronics,65,100
+S007,Mathematics,90,100
+S007,Python,50,100
+S007,Data Analytics,61,100
+S007,Digital Electronics,72,100
+S008,Mathematics,97,100
+S008,Python,57,100
+S008,Data Analytics,68,100
+S008,Digital Electronics,79,100
+S009,Mathematics,53,100
+S009,Python,64,100
+S009,Data Analytics,75,100
+S009,Digital Electronics,86,100
+S010,Mathematics,60,100
+S010,Python,71,100
+S010,Data Analytics,82,100
+S010,Digital Electronics,93,100
+S011,Mathematics,67,100
+S011,Python,78,100
+S011,Data Analytics,89,100
+S011,Digital Electronics,49,100
+S012,Mathematics,74,100
+S012,Python,85,100
+S012,Data Analytics,96,100
+S012,Digital Electronics,56,100
+S013,Mathematics,81,100
+S013,Python,92,100
+S013,Data Analytics,52,100
+S013,Digital Electronics,63,100
+S014,Mathematics,88,100
+S014,Python,48,100
+S014,Data Analytics,59,100
+S014,Digital Electronics,70,100
+S015,Mathematics,95,100
+S015,Python,55,100
+S015,Data Analytics,66,100
+S015,Digital Electronics,77,100
+S016,Mathematics,51,100
+S016,Python,62,100
+S016,Data Analytics,73,100
+S016,Digital Electronics,84,100
+S017,Mathematics,58,100
+S017,Python,69,100
+S017,Data Analytics,80,100
+S017,Digital Electronics,91,100
+S018,Mathematics,65,100
+S018,Python,76,100
+S018,Data Analytics,87,100
+S018,Digital Electronics,98,100
+S019,Mathematics,72,100
+S019,Python,83,100
+S019,Data Analytics,94,100
+S019,Digital Electronics,54,100
+S020,Mathematics,79,100
+S020,Python,90,100
+S020,Data Analytics,50,100
+S020,Digital Electronics,61,100

@@ -1,0 +1,81 @@
+student_id,subject,classes_attended,total_classes
+S001,Mathematics,12,20
+S001,Python,14,20
+S001,Data Analytics,16,20
+S001,Digital Electronics,18,20
+S002,Mathematics,15,20
+S002,Python,17,20
+S002,Data Analytics,19,20
+S002,Digital Electronics,12,20
+S003,Mathematics,18,20
+S003,Python,20,20
+S003,Data Analytics,13,20
+S003,Digital Electronics,15,20
+S004,Mathematics,12,20
+S004,Python,14,20
+S004,Data Analytics,16,20
+S004,Digital Electronics,18,20
+S005,Mathematics,15,20
+S005,Python,17,20
+S005,Data Analytics,19,20
+S005,Digital Electronics,12,20
+S006,Mathematics,18,20
+S006,Python,20,20
+S006,Data Analytics,13,20
+S006,Digital Electronics,15,20
+S007,Mathematics,12,20
+S007,Python,14,20
+S007,Data Analytics,16,20
+S007,Digital Electronics,18,20
+S008,Mathematics,15,20
+S008,Python,17,20
+S008,Data Analytics,19,20
+S008,Digital Electronics,12,20
+S009,Mathematics,18,20
+S009,Python,20,20
+S009,Data Analytics,13,20
+S009,Digital Electronics,15,20
+S010,Mathematics,12,20
+S010,Python,14,20
+S010,Data Analytics,16,20
+S010,Digital Electronics,18,20
+S011,Mathematics,15,20
+S011,Python,17,20
+S011,Data Analytics,19,20
+S011,Digital Electronics,12,20
+S012,Mathematics,18,20
+S012,Python,20,20
+S012,Data Analytics,13,20
+S012,Digital Electronics,15,20
+S013,Mathematics,12,20
+S013,Python,14,20
+S013,Data Analytics,16,20
+S013,Digital Electronics,18,20
+S014,Mathematics,15,20
+S014,Python,17,20
+S014,Data Analytics,19,20
+S014,Digital Electronics,12,20
+S015,Mathematics,18,20
+S015,Python,20,20
+S015,Data Analytics,13,20
+S015,Digital Electronics,15,20
+S016,Mathematics,12,20
+S016,Python,14,20
+S016,Data Analytics,16,20
+S016,Digital Electronics,18,20
+S017,Mathematics,15,20
+S017,Python,17,20
+S017,Data Analytics,19,20
+S017,Digital Electronics,12,20
+S018,Mathematics,18,20
+S018,Python,20,20
+S018,Data Analytics,13,20
+S018,Digital Electronics,15,20
+S019,Mathematics,12,20
+S019,Python,14,20
+S019,Data Analytics,16,20
+S019,Digital Electronics,18,20
+S020,Mathematics,15,20
+S020,Python,17,20
+S020,Data Analytics,19,20
+S020,Digital Electronics,12,20
